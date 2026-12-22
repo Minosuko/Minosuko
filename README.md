@@ -1,12 +1,7 @@
 
 
-### <p align="center" width="100%">Just a Fox</p>
+# <p align="center" width="100%">Just a Fox</p>
 
-<div align="center">
-	<img src="https://minosuko.id.vn/assets/images/avatar.svg" alt="Profile Picture" width="35%">
-</div>
-
-# <p align="center" width="100%">About Me</p>
 <div align="center">
 <h1>Nothing to see here</h1>
 </div>
