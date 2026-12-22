@@ -1,10 +1,7 @@
 
 
-# <p align="center" width="100%">Just a Fox</p>
+# <p align="center" width="100%">Just a Fox, Nothing to see here</p>
 
-<div align="center">
-<h1>Nothing to see here</h1>
-</div>
 <p align="center" width="100%">
 	<img alt="Minosuko's GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=Minosuko&theme=tokyonight&hide_border=true&bg_color=0D111700"/>
 </p>
